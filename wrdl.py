@@ -25,14 +25,7 @@ with open("/home/finn/Code/wrdl/words") as f:
 while True:
     tri=0
     word=random.choice(words).strip()
-    tries=[
-        "     ",
-	    "     ",
-	    "     ",
-	    "     ",
-	    "     ",
-	    "     ",
-        ]
+    tries=["     "]*6
     while True:
         put(reset())
         clear()
