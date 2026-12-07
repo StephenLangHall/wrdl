@@ -8,7 +8,6 @@ def draw(tries,word):
     for y,tri in enumerate(tries):
         put(" "*buf)
         for x,c in enumerate(tri):
-            color=""
             if c==word[x]:
                 color=bgGreen()
             elif c in word:
@@ -19,7 +18,7 @@ def draw(tries,word):
         print()
 
 words=[]
-with open("/home/finn/Code/wrdl/words") as f:
+with open("words") as f:
     words=f.readlines()
 
 while True:
