@@ -2,6 +2,7 @@ from ansi import *
 import random
 
 buf=7
+width=30
 
 def draw(tries,word):
     for y,tri in enumerate(tries):
